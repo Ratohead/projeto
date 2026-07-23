@@ -1,0 +1,102 @@
+body {
+  background-color: rgb(178, 212, 212);
+  font-family: Arial, Helvetica, sans-serif;
+}
+header,
+nav,
+aside,
+#personagem h2,
+#personagem h3,#form2, #pConCan  {
+  text-align: center;
+}
+
+h2 {
+  font-family: Georgia, Arial rgb(0, 0, 0);
+  text-decoration: overline underline;
+}
+
+footer {
+  text-align: center;
+}
+#formulario {
+  background-color: rgb(168, 168, 168);
+  width: 250px;
+  border: 3px solid black;
+  margin: 50px auto;
+  padding-right: 20px;
+  padding-left: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+article,
+article p {
+  overflow: auto;
+}
+
+#cadastro h2 {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: -45px;
+  background-color: rgb(255, 255, 255);
+  color: black;
+  width: 128px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  object-fit: cover;
+}
+#personagem img {
+  width: 180px;
+  height: 180px;
+  float: right;
+  padding-right: 10px;
+  margin-right: 10px;
+}
+#personagem h3 {
+  background-color: aliceblue;
+  border-left: 4px solid black;
+  border-top: 4px solid black;
+}
+#personagem img {
+  padding-right: 10px;
+  padding-left: 10px;
+  border-right: 10px solid black;
+  border-left: 10px solid white;
+}
+.criarMenu {
+  display: flex;
+  gap: 10px;
+}
+.criarMenu aside {
+  border: 3px solid black;
+  padding: 8px 10px;
+  width: fit-content;
+  margin-left: 10px;
+}
+
+.criarMenu section {
+  flex: 1;
+}
+.criarMenu a {
+  width: 170px;
+  margin: 10px 5px;
+}
+nav {
+  margin-bottom: 15px;
+}
+
+#form2 button{
+  opacity: 0;
+}
+
+#form3 {
+  margin: auto 620px;
+  margin-bottom: 10px;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-top: 10px;
+  padding-bottom: 14px;
+  border: 2px solid black;
+  background-color: rgb(255, 255, 255);
+}
